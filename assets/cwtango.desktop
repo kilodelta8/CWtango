@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=CWtango
+Comment=Cross-Platform Morse Code (CW) Training Suite with KiloKeyer Integration
+Exec=CWtango
+Icon=cwtango
+Terminal=false
+Categories=Education;HamRadio;Utility;
+Keywords=CW;Morse;Amateur Radio;Ham Radio;KiloKeyer;

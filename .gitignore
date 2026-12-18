@@ -1,0 +1,21 @@
+# Build directories
+build/
+cmake-build-*/
+out/
+
+# IDE & OS files
+.DS_Store
+.vscode/
+.idea/
+*.user
+compile_commands.json
+
+# Generated docs
+docs/doxygen/
+docs/html/
+docs/latex/
+
+# Local SQLite databases
+*.db
+*.db-journal
+*.db-wal

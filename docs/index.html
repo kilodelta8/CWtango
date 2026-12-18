@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CWtango — Modern Morse Code Training Suite</title>
+  <meta name="description" content="CWtango is a native, low-latency Morse Code training suite for macOS, Linux, Raspberry Pi 5, and Windows with plug-and-play KiloKeyer support." />
+  <link rel="icon" type="image/png" href="icon_002.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="disclaimer-bar" role="note" aria-label="Disclaimer">
+    <div class="container">
+      <strong>Disclaimer:</strong> CWtango is an open-source amateur radio training and simulation tool provided
+      &ldquo;as is&rdquo; for educational CW practice only&mdash;not for emergency or unsupervised on-air RF transmission.
+      Operators are responsible for complying with local amateur radio regulations and hardware safety.
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-row">
+      <a class="brand" href="#top">
+        <img src="icon_002.png" alt="CWtango brass iambic paddle icon" class="brand-icon" />
+        <span class="brand-name">CWtango</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#kilokeyer">KiloKeyer</a>
+        <a href="#training">Training</a>
+        <a href="#quickstart">Quick Start</a>
+        <a href="https://github.com/kilodelta8/CWtango" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero & Downloads -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Built for Amateur Radio Operators</p>
+          <h1>Master Morse Code with Real Band Feel and Zero Lag.</h1>
+          <p class="lead">
+            CWtango pairs crisp, click-free audio synthesis with realistic HF band conditions
+            and effortless USB plug-and-play support for the ESP32-S3 <strong>KiloKeyer</strong>.
+            Practice receiving, sending, simulated on-air contacts, and live online CW on macOS,
+            Debian Linux, Raspberry Pi 5, and Windows.
+          </p>
+          <div class="download-group" id="downloads">
+            <a class="btn btn-primary" href="https://github.com/kilodelta8/CWtango/releases/latest">
+              Download for macOS
+            </a>
+            <a class="btn btn-secondary" href="https://github.com/kilodelta8/CWtango/releases/latest">
+              Debian &amp; Raspberry Pi 5
+            </a>
+            <a class="btn btn-secondary" href="https://github.com/kilodelta8/CWtango/releases/latest">
+              Windows
+            </a>
+          </div>
+          <p class="download-note" id="platform-hint">
+            All installers are published on the CWtango Releases page.
+          </p>
+        </div>
+        <div class="hero-visual">
+          <div class="icon-stage">
+            <img src="icon_002.png" alt="CWtango application icon" class="hero-icon" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KiloKeyer Plug-and-Play -->
+    <section class="section section-alt" id="kilokeyer">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Hardware Integration</p>
+          <h2>KiloKeyer Plug-and-Play</h2>
+          <p class="section-lead">
+            No port hunting, no driver headaches. Plug in your ESP32-S3 KiloKeyer and start sending right away.
+          </p>
+        </div>
+        <div class="feature-grid three-col">
+          <article class="card">
+            <h3>Automatic Connection</h3>
+            <p>
+              CWtango watches for your KiloKeyer in the background and connects the moment you plug it in,
+              lighting up the green status badge in the top bar.
+            </p>
+          </article>
+          <article class="card">
+            <h3>True Hardware Timing</h3>
+            <p>
+              Every key-down and key-up event is timestamped directly by the KiloKeyer's own clock,
+              keeping your WPM and rhythm scores accurate down to the millisecond.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Instant Mode Sync &amp; Practice Fallback</h3>
+            <p>
+              Switch between Straight Key, Iambic, and Audio Passthrough right on the keyer and see it reflected live.
+              Away from your shack? Use your Spacebar to keep practicing offline.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- The 4 Training Phases -->
+    <section class="section" id="training">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Four-Stage Progression</p>
+          <h2>From First Character to Live On-Air Contacts</h2>
+          <p class="section-lead">
+            Every session tracks your progress locally and adapts future drills toward the characters you miss most.
+          </p>
+        </div>
+        <div class="feature-grid two-col">
+          <article class="card phase-card">
+            <span class="phase-tag">Phase 1 &bull; Receiving (RX)</span>
+            <h3>Koch, Farnsworth &amp; Realistic Band Conditions</h3>
+            <p>
+              Dial in independent character and effective speeds, unlock new characters at 90% accuracy,
+              and mix in atmospheric static (QRN), nearby stations (QRM), and slow fading (QSB). Copy fresh
+              live headlines or summaries, then grade your transcription character by character.
+            </p>
+          </article>
+          <article class="card phase-card">
+            <span class="phase-tag">Phase 2 &bull; Transmitting (TX)</span>
+            <h3>Real-Time Decoder &amp; Fist Rhythm Grader</h3>
+            <p>
+              Drill letters, numbers, punctuation, prosigns, and callsigns. CWtango decodes your sending
+              in real time and scores both character accuracy and dit-to-dah rhythm balance with live visual feedback.
+            </p>
+          </article>
+          <article class="card phase-card">
+            <span class="phase-tag">Phase 3 &bull; Simulated QSO</span>
+            <h3>Virtual 40m &amp; 20m Band with Waterfall &amp; VFO</h3>
+            <p>
+              Spin the VFO dial across a lively band of simulated stations. Practice Search &amp; Pounce by answering
+              CQ calls, or find a clear spot and call CQ yourself—complete with dynamic RST, QTH, and Name exchanges
+              saved to your logbook.
+            </p>
+          </article>
+          <article class="card phase-card">
+            <span class="phase-tag">Phase 4 &bull; Live Online CW</span>
+            <h3>Low-Latency Practice Rooms</h3>
+            <p>
+              Join speed-matched rooms—15 WPM, 20+ WPM, or Straight Key—and send live Morse with other operators.
+              Built-in rhythm smoothing keeps incoming keying crisp even across busy internet links.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Start Guide -->
+    <section class="section section-alt" id="quickstart">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Get On The Air Fast</p>
+          <h2>Quick Start Guide</h2>
+        </div>
+        <ol class="steps-list">
+          <li class="step-item">
+            <span class="step-num">1</span>
+            <div>
+              <h3>Download &amp; Launch CWtango</h3>
+              <p>Grab the latest release for macOS, Debian/Raspberry Pi 5, or Windows and open CWtango.</p>
+            </div>
+          </li>
+          <li class="step-item">
+            <span class="step-num">2</span>
+            <div>
+              <h3>Plug In Your KiloKeyer (Optional)</h3>
+              <p>Connect your ESP32-S3 KiloKeyer over USB. The top toolbar turns green automatically, or hold the Spacebar to test without hardware.</p>
+            </div>
+          </li>
+          <li class="step-item">
+            <span class="step-num">3</span>
+            <div>
+              <h3>Tune Your Sidetone &amp; Band Feel</h3>
+              <p>Set your preferred sidetone pitch (400–900 Hz) and volume in the top bar, then explore QRN, QRM, and QSB in the RX tab.</p>
+            </div>
+          </li>
+          <li class="step-item">
+            <span class="step-num">4</span>
+            <div>
+              <h3>Build Speed Every Day</h3>
+              <p>Track your Koch level, accuracy history, and weak-character heatmap inside your local operator profile.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>
+        Created by <strong>John Durham (KD8UFZ)</strong> &middot; Part of the
+        <a href="https://github.com/kilodelta8" target="_blank" rel="noopener">kilodelta8</a> amateur radio ecosystem.
+      </p>
+      <p class="footer-sub">Open-source &middot; 73 de KD8UFZ</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
